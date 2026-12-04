@@ -1,3 +1,3 @@
-"""Planned for BR-02. Build oldest-first stock transitions."""
+"""Define stock ages and validate transitions. Planned work for BR-01 (#2)."""
 
-TICKET = "BR-02"
+TICKET = "BR-01"
