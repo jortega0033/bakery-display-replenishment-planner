@@ -16,20 +16,20 @@ The home page shows the current scaffold status and /health reports that the loc
 
 ## Program goal
 
-Build an offline age-aware stock planner using exact demand probabilities and inventory transitions. Extend it to shared oven capacity, multiple products, demand revisions and reproducible policy comparisons.
+Build an offline multi-product policy solver that uses an exact stock-age and lead-time state, shared oven capacity and checked pruning. Extend it to more products, demand revisions and comparisons.
 
-**Score.** Count wrong first actions, exact expected costs and stock-accounting failures against an independent scenario tree. The target is zero.
+**Score.** Count wrong expected costs, first bake vectors and invalid inventory transitions against independent checks. The target is zero.
 
 | Phase | Content and finish line | Hours (rough) | Issue |
 | --- | --- | ---: | --- |
-| 1 | Find a replenishment plan with exact expected waste and shortage costs. Match the exact expected cost and first bake choice on 250 small scenario trees. In the one-day case bake two at expected cost three. | 81 | [#1](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/1) |
-| 2 | Products with shared capacity. Sixty two-product fixtures match exhaustive policy costs. | 90 | [#9](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/9) |
+| 1 | Solve exact multi-product replenishment under a shared oven cap. Match exact cost and first bake on 60 independent small multi-product scenario trees. Keep the one-day bake-two and cost-three fixture as a base check. | 114 | [#1](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/1) |
+| 2 | More products and shared resources. Sixty wider fixtures match exact results under independent oven and tray constraints. | 90 | [#9](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/9) |
 | 3 | Hourly demand windows. Seventy short window histories preserve stock and timing. | 87 | [#10](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/10) |
-| 4 | Lead times and stock transfers. Fifty coupled-state cases match an independent tree. | 89 | [#11](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/11) |
+| 4 | Stock transfers between counters. Fifty linked-counter cases match an independent scenario tree. | 89 | [#11](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/11) |
 | 5 | Versioned demand comparisons. One hundred changes reproduce all first-action deltas. | 86 | [#12](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/12) |
 | 6 | Seasonal scenario bundles. Thirty local reports replay all order and waste totals. | 91 | [#13](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/13) |
 
-Phase 1 is estimated at 81 engineer hours. The full program is estimated at 524 hours.
+Phase 1 is estimated at 114 engineer hours. The full program is estimated at 557 hours.
 
 Read the [phase 1 plan](docs/PROJECT-PLAN.md), [architecture](docs/architecture.md) and [program issue](https://github.com/jortega0033/bakery-display-replenishment-planner/issues/8). In an offline copy, use tickets/README.md to find the exported issues.
 
