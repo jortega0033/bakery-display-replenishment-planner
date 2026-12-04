@@ -1,0 +1,7 @@
+[project]
+name = "bakery-display-replenishment-planner"
+description = "Small bakery display replenishment and waste planning"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
